@@ -1,14 +1,14 @@
 {
-  "timestamp": 1796583734201,
-  "updated_at": "2026-12-07T02:02:09.206782+07:00",
-  "usd_thb": 33.99,
+  "timestamp": 1796689131656,
+  "updated_at": "2026-12-08T07:18:46.836848+07:00",
+  "usd_thb": 33.86,
   "gold": {
-    "bar_buy": 60750.0,
-    "bar_sell": 60950.0,
-    "ornament_buy": 59533.32,
-    "ornament_sell": 61750.0,
-    "update_date": "06/12/2569",
-    "update_time": "เวลา 09:13 น. (ครั้งที่ 1)"
+    "bar_buy": 60400.0,
+    "bar_sell": 60600.0,
+    "ornament_buy": 59184.64,
+    "ornament_sell": 61400.0,
+    "update_date": "07/12/2569",
+    "update_time": "เวลา 17:19 น. (ครั้งที่ 40)"
   },
   "thai_stocks": {
     "PTT": {
@@ -116,53 +116,53 @@
   },
   "us_stocks": {
     "AAPL": {
-      "price_usd": 345.87,
-      "change_pct": -0.28,
+      "price_usd": 349.46,
+      "change_pct": 1.04,
       "name": "Apple Inc."
     },
     "TSLA": {
-      "price_usd": 410.65,
-      "change_pct": -3.32,
+      "price_usd": 368.12,
+      "change_pct": -10.36,
       "name": "Tesla, Inc."
     },
     "NVDA": {
-      "price_usd": 138.81,
-      "change_pct": -7.81,
+      "price_usd": 130.87,
+      "change_pct": -5.72,
       "name": "NVIDIA Corporation"
     },
     "VOO": {
-      "price_usd": 669.37,
-      "change_pct": -1.49,
+      "price_usd": 662.89,
+      "change_pct": -0.97,
       "name": "Vanguard S&P 500 ETF"
     },
     "QQQ": {
-      "price_usd": 654.41,
-      "change_pct": -2.64,
+      "price_usd": 644.16,
+      "change_pct": -1.57,
       "name": "Invesco QQQ Trust"
     },
     "MSFT": {
-      "price_usd": 450.0,
-      "change_pct": -3.66,
+      "price_usd": 458.57,
+      "change_pct": 1.9,
       "name": "Microsoft Corporation"
     },
     "GOOGL": {
-      "price_usd": 285.39,
-      "change_pct": -2.17,
+      "price_usd": 287.75,
+      "change_pct": 0.9,
       "name": "Alphabet Inc."
     },
     "AMZN": {
-      "price_usd": 254.52,
-      "change_pct": -1.65,
+      "price_usd": 255.26,
+      "change_pct": 0.29,
       "name": "Amazon.com, Inc."
     },
     "SPY": {
-      "price_usd": 728.08,
-      "change_pct": -1.5,
+      "price_usd": 721.14,
+      "change_pct": -0.95,
       "name": "State Street SPDR S&P 500 ETF Trust"
     },
     "META": {
-      "price_usd": 625.7,
-      "change_pct": -0.29,
+      "price_usd": 650.6,
+      "change_pct": 3.98,
       "name": "Meta Platforms, Inc."
     }
   },
@@ -176,54 +176,54 @@
       "change_pct": 0.0
     },
     "BTC": {
-      "price_usd": 46904.93,
-      "price_thb": 1594298.66,
-      "change_pct": 6.64
+      "price_usd": 47660.03,
+      "price_thb": 1613768.47,
+      "change_pct": 0.67
     },
     "ETH": {
-      "price_usd": 1468.5,
-      "price_thb": 49914.16,
-      "change_pct": 9.27
+      "price_usd": 1450.49,
+      "price_thb": 49113.72,
+      "change_pct": -0.4
     },
     "BNB": {
-      "price_usd": 464.9,
-      "price_thb": 15801.86,
-      "change_pct": 8.1
+      "price_usd": 452.86,
+      "price_thb": 15333.94,
+      "change_pct": -3.1
     },
     "SOL": {
-      "price_usd": 62.62,
-      "price_thb": 2128.46,
-      "change_pct": 10.39
+      "price_usd": 59.44,
+      "price_thb": 2012.63,
+      "change_pct": -4.76
     },
     "XRP": {
-      "price_usd": 0.78,
-      "price_thb": 26.57,
-      "change_pct": 5.44
+      "price_usd": 0.79,
+      "price_thb": 26.87,
+      "change_pct": 0.67
     },
     "ADA": {
       "price_usd": 0.13,
-      "price_thb": 4.42,
-      "change_pct": 6.86
+      "price_thb": 4.4,
+      "change_pct": -1.24
     },
     "DOGE": {
       "price_usd": 0.05,
-      "price_thb": 1.7,
-      "change_pct": 13.41
+      "price_thb": 1.65,
+      "change_pct": -2.46
     },
     "DOT": {
       "price_usd": 0.53,
-      "price_thb": 18.09,
-      "change_pct": 5.48
+      "price_thb": 17.92,
+      "change_pct": -0.44
     },
     "LINK": {
-      "price_usd": 7.75,
-      "price_thb": 263.29,
-      "change_pct": 5.57
+      "price_usd": 7.46,
+      "price_thb": 252.64,
+      "change_pct": -3.87
     },
     "AVAX": {
-      "price_usd": 5.74,
-      "price_thb": 195.27,
-      "change_pct": 7.42
+      "price_usd": 5.62,
+      "price_thb": 190.4,
+      "change_pct": -2.17
     }
   }
 }
