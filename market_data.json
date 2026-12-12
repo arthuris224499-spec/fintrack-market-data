@@ -1,26 +1,26 @@
 {
-  "timestamp": 1796962142310,
-  "updated_at": "2026-12-11T11:08:57.267181+07:00",
-  "usd_thb": 33.95,
+  "timestamp": 1797047827869,
+  "updated_at": "2026-12-12T10:57:01.371757+07:00",
+  "usd_thb": 33.96,
   "gold": {
-    "bar_buy": 58600.0,
-    "bar_sell": 58800.0,
-    "ornament_buy": 57426.08,
-    "ornament_sell": 59600.0,
-    "update_date": "11/12/2569",
-    "update_time": "เวลา 11:03 น. (ครั้งที่ 12)"
+    "bar_buy": 59800.0,
+    "bar_sell": 60000.0,
+    "ornament_buy": 58608.56,
+    "ornament_sell": 60800.0,
+    "update_date": "12/12/2569",
+    "update_time": "เวลา 09:03 น. (ครั้งที่ 1)"
   },
   "thai_stocks": {
     "PTT": {
-      "price": 38.2,
+      "price": 37.8,
       "prev_close": 38.4,
-      "change_pct": -0.52,
+      "change_pct": -1.56,
       "name": "PTT Public Company Limited"
     },
     "DELTA": {
-      "price": 168.5,
+      "price": 169.0,
       "prev_close": 175.5,
-      "change_pct": -3.99,
+      "change_pct": -3.7,
       "name": "Delta Electronics (Thailand) Public Company Limited"
     },
     "CPALL": {
@@ -30,15 +30,15 @@
       "name": "CP ALL Public Company Limited"
     },
     "AOT": {
-      "price": 52.5,
+      "price": 52.25,
       "prev_close": 53.0,
-      "change_pct": -0.94,
+      "change_pct": -1.42,
       "name": "Airports of Thailand Public Company Limited"
     },
     "BDMS": {
-      "price": 20.8,
+      "price": 20.9,
       "prev_close": 20.85,
-      "change_pct": -0.24,
+      "change_pct": 0.24,
       "name": "Bangkok Dusit Medical Services Public Company Limited"
     },
     "SCB": {
@@ -48,15 +48,15 @@
       "name": "SCB X Public Company Limited"
     },
     "KBANK": {
-      "price": 250.0,
+      "price": 248.0,
       "prev_close": 252.0,
-      "change_pct": -0.79,
+      "change_pct": -1.59,
       "name": "Kasikornbank Public Company Limited"
     },
     "ADVANC": {
-      "price": 330.0,
+      "price": 328.0,
       "prev_close": 330.0,
-      "change_pct": 0.0,
+      "change_pct": -0.61,
       "name": "Advanced Info Service Public Company Limited"
     },
     "GULF": {
@@ -66,103 +66,103 @@
       "name": "Gulf Development Public Company Limited"
     },
     "TRUE": {
-      "price": 12.7,
+      "price": 12.6,
       "prev_close": 12.65,
-      "change_pct": 0.4,
+      "change_pct": -0.4,
       "name": "True Corporation Public Company Limited"
     },
     "KTB": {
-      "price": 43.2,
+      "price": 42.6,
       "prev_close": 43.1,
-      "change_pct": 0.23,
+      "change_pct": -1.16,
       "name": "Krung Thai Bank Public Company Limited"
     },
     "HANA": {
-      "price": 42.3,
+      "price": 40.2,
       "prev_close": 43.9,
-      "change_pct": -3.64,
+      "change_pct": -8.43,
       "name": "Hana Microelectronics Public Company Limited"
     },
     "SCC": {
-      "price": 235.0,
+      "price": 233.0,
       "prev_close": 234.0,
-      "change_pct": 0.43,
+      "change_pct": -0.43,
       "name": "The Siam Cement Public Company Limited"
     },
     "PTTGC": {
-      "price": 39.0,
+      "price": 37.4,
       "prev_close": 39.1,
-      "change_pct": -0.26,
+      "change_pct": -4.35,
       "name": "PTT Global Chemical Public Company Limited"
     },
     "OR": {
-      "price": 12.4,
+      "price": 12.45,
       "prev_close": 12.4,
-      "change_pct": 0.0,
+      "change_pct": 0.4,
       "name": "PTT Oil and Retail Business Public Company Limited"
     },
     "MINT": {
-      "price": 23.65,
+      "price": 23.35,
       "prev_close": 23.45,
-      "change_pct": 0.85,
+      "change_pct": -0.43,
       "name": "Minor International Public Company Limited"
     },
     "CPF": {
-      "price": 19.65,
+      "price": 19.55,
       "prev_close": 19.55,
-      "change_pct": 0.51,
+      "change_pct": 0.0,
       "name": "Charoen Pokphand Foods Public Company Limited"
     }
   },
   "us_stocks": {
     "AAPL": {
-      "price_usd": 341.43,
-      "change_pct": -3.08,
+      "price_usd": 338.65,
+      "change_pct": -0.81,
       "name": "Apple Inc."
     },
     "TSLA": {
-      "price_usd": 347.87,
-      "change_pct": -0.33,
+      "price_usd": 349.17,
+      "change_pct": 0.37,
       "name": "Tesla, Inc."
     },
     "NVDA": {
-      "price_usd": 125.57,
-      "change_pct": -5.46,
+      "price_usd": 127.53,
+      "change_pct": 1.56,
       "name": "NVIDIA Corporation"
     },
     "VOO": {
-      "price_usd": 646.73,
-      "change_pct": -2.91,
+      "price_usd": 648.43,
+      "change_pct": 0.26,
       "name": "Vanguard S&P 500 ETF"
     },
     "QQQ": {
-      "price_usd": 632.6,
-      "change_pct": -3.23,
+      "price_usd": 640.57,
+      "change_pct": 1.26,
       "name": "Invesco QQQ Trust"
     },
     "MSFT": {
-      "price_usd": 441.6,
-      "change_pct": -3.56,
+      "price_usd": 439.91,
+      "change_pct": -0.38,
       "name": "Microsoft Corporation"
     },
     "GOOGL": {
-      "price_usd": 271.98,
-      "change_pct": -3.74,
+      "price_usd": 268.85,
+      "change_pct": -1.15,
       "name": "Alphabet Inc."
     },
     "AMZN": {
-      "price_usd": 249.89,
-      "change_pct": -2.97,
+      "price_usd": 252.39,
+      "change_pct": 1.0,
       "name": "Amazon.com, Inc."
     },
     "SPY": {
-      "price_usd": 703.5,
-      "change_pct": -2.93,
+      "price_usd": 705.29,
+      "change_pct": 0.25,
       "name": "State Street SPDR S&P 500 ETF Trust"
     },
     "META": {
-      "price_usd": 649.34,
-      "change_pct": -0.28,
+      "price_usd": 687.34,
+      "change_pct": 5.85,
       "name": "Meta Platforms, Inc."
     }
   },
@@ -176,54 +176,54 @@
       "change_pct": 0.0
     },
     "BTC": {
-      "price_usd": 46883.81,
-      "price_thb": 1591705.3,
-      "change_pct": -4.01
+      "price_usd": 47579.94,
+      "price_thb": 1615814.88,
+      "change_pct": 1.74
     },
     "ETH": {
-      "price_usd": 1454.83,
-      "price_thb": 49391.42,
-      "change_pct": -1.58
+      "price_usd": 1459.98,
+      "price_thb": 49580.81,
+      "change_pct": 0.54
     },
     "BNB": {
-      "price_usd": 441.77,
-      "price_thb": 14998.0,
-      "change_pct": -2.04
+      "price_usd": 449.09,
+      "price_thb": 15250.94,
+      "change_pct": 1.67
     },
     "SOL": {
-      "price_usd": 58.07,
-      "price_thb": 1971.5,
-      "change_pct": -4.53
+      "price_usd": 57.9,
+      "price_thb": 1966.31,
+      "change_pct": -0.27
     },
     "XRP": {
       "price_usd": 0.78,
-      "price_thb": 26.58,
-      "change_pct": -3.35
+      "price_thb": 26.52,
+      "change_pct": -0.23
     },
     "ADA": {
-      "price_usd": 0.12,
-      "price_thb": 4.24,
-      "change_pct": -3.99
+      "price_usd": 0.13,
+      "price_thb": 4.28,
+      "change_pct": 0.87
     },
     "DOGE": {
       "price_usd": 0.05,
-      "price_thb": 1.61,
-      "change_pct": -2.39
+      "price_thb": 1.62,
+      "change_pct": 1.03
     },
     "DOT": {
-      "price_usd": 0.53,
-      "price_thb": 18.09,
-      "change_pct": -2.27
+      "price_usd": 0.54,
+      "price_thb": 18.47,
+      "change_pct": 1.43
     },
     "LINK": {
-      "price_usd": 7.15,
-      "price_thb": 242.6,
-      "change_pct": -4.19
+      "price_usd": 7.24,
+      "price_thb": 245.84,
+      "change_pct": 1.34
     },
     "AVAX": {
-      "price_usd": 5.62,
-      "price_thb": 190.74,
-      "change_pct": -1.91
+      "price_usd": 5.79,
+      "price_thb": 196.53,
+      "change_pct": 2.16
     }
   }
 }
