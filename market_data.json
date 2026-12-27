@@ -1,14 +1,14 @@
 {
-  "timestamp": 1798303571531,
-  "updated_at": "2026-12-26T23:46:06.519579+07:00",
-  "usd_thb": 33.94,
+  "timestamp": 1798391749578,
+  "updated_at": "2026-12-28T00:15:44.653670+07:00",
+  "usd_thb": 33.93,
   "gold": {
     "bar_buy": 58300.0,
     "bar_sell": 58500.0,
     "ornament_buy": 57138.04,
     "ornament_sell": 59300.0,
-    "update_date": "26/12/2569",
-    "update_time": "เวลา 09:08 น. (ครั้งที่ 1)"
+    "update_date": "27/12/2569",
+    "update_time": "เวลา 09:05 น. (ครั้งที่ 1)"
   },
   "thai_stocks": {
     "PTT": {
@@ -176,54 +176,54 @@
       "change_pct": 0.0
     },
     "BTC": {
-      "price_usd": 49463.37,
-      "price_thb": 1678786.65,
-      "change_pct": 0.19
+      "price_usd": 50104.99,
+      "price_thb": 1700062.48,
+      "change_pct": 1.06
     },
     "ETH": {
-      "price_usd": 1580.85,
-      "price_thb": 53653.93,
-      "change_pct": 0.44
+      "price_usd": 1601.63,
+      "price_thb": 54343.27,
+      "change_pct": 1.11
     },
     "BNB": {
-      "price_usd": 467.52,
-      "price_thb": 15867.72,
-      "change_pct": 0.47
+      "price_usd": 471.66,
+      "price_thb": 16003.58,
+      "change_pct": 0.66
     },
     "SOL": {
-      "price_usd": 60.32,
-      "price_thb": 2047.11,
-      "change_pct": -0.87
+      "price_usd": 60.85,
+      "price_thb": 2064.64,
+      "change_pct": 0.82
     },
     "XRP": {
-      "price_usd": 0.81,
-      "price_thb": 27.38,
-      "change_pct": -0.47
+      "price_usd": 0.8,
+      "price_thb": 27.27,
+      "change_pct": -0.26
     },
     "ADA": {
       "price_usd": 0.13,
-      "price_thb": 4.33,
-      "change_pct": -1.37
+      "price_thb": 4.28,
+      "change_pct": -1.36
     },
     "DOGE": {
       "price_usd": 0.05,
-      "price_thb": 1.68,
-      "change_pct": -0.84
+      "price_thb": 1.65,
+      "change_pct": -1.56
     },
     "DOT": {
-      "price_usd": 0.55,
-      "price_thb": 18.73,
-      "change_pct": -1.27
+      "price_usd": 0.54,
+      "price_thb": 18.41,
+      "change_pct": 0.33
     },
     "LINK": {
       "price_usd": 7.9,
-      "price_thb": 268.19,
-      "change_pct": 1.44
+      "price_thb": 267.91,
+      "change_pct": 0.39
     },
     "AVAX": {
-      "price_usd": 5.73,
-      "price_thb": 194.54,
-      "change_pct": -2.67
+      "price_usd": 5.78,
+      "price_thb": 196.06,
+      "change_pct": 0.11
     }
   }
 }
